@@ -5,7 +5,7 @@
 Rather than standard storefront layouts, VistaShelf is modeled after physical artisan galleries, using editorial layouts, tactile animations, and sharp dark typography to showcase premium desk implements.
 
 🚀 **[View Live Demo](#)**  
-*(Replace the `#` above with your hosted URL once deployed, e.g., Vercel or Netlify)*
+
 
 ---
 
