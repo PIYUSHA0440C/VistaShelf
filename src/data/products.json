@@ -1,0 +1,462 @@
+[
+  {
+    "id": "zenith-keypress",
+    "title": "Zenith Keypress",
+    "tagline": "Precision-engineered for the architecture of every keystroke.",
+    "brand": "AetherForm",
+    "rating": 4.9,
+    "reviewCount": 128,
+    "price": 349.00,
+    "originalPrice": 399.00,
+    "discount": 12,
+    "currency": "$",
+    "description": "An architectural marvel for your desk. The Zenith Keypress features a seamless CNC-milled brass and billet aluminum enclosure, weighted to a massive 2.8kg. Designed for acoustic purity, it features a gasket-mounted plate, custom dampening foam, and custom tactile switches lubricated by hand. VistaShelf's flagship typing instrument is built to last a lifetime.",
+    "specs": [
+      { "label": "Case Material", "value": "6063 Anodized Aluminum & Brushed Brass Weight" },
+      { "label": "Mounting", "value": "Poron Gasket Mount with Leaf-Spring Plate" },
+      { "label": "Layout", "value": "75% Minimalist Layout (82 Keys)" },
+      { "label": "Switches", "value": "Aether Copper Tactiles (55g actuation, hand-lubed)" },
+      { "label": "Keycaps", "value": "Double-shot PBT Cherry Profile, custom legends" },
+      { "label": "Connectivity", "value": "USB-C (Detachable braided aviator cable included)" },
+      { "label": "Weight", "value": "2.85 kg (6.28 lbs) built" }
+    ],
+    "shipping": "Complimentary worldwide express shipping. Ships in a bespoke wooden storage crate with extra keycaps, switch puller, and custom coiled cable. Orders processed within 24 hours.",
+    "variants": {
+      "colors": [
+        {
+          "name": "Copper Onyx",
+          "hex": "#12131C",
+          "accent": "#C5A059",
+          "images": [
+            "https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?q=80&w=1200",
+            "https://images.unsplash.com/photo-1587829741301-dc798b83add3?q=80&w=1200",
+            "https://images.unsplash.com/photo-1595225476474-87563907a212?q=80&w=1200"
+          ]
+        },
+        {
+          "name": "Alabaster Gold",
+          "hex": "#F4F1EA",
+          "accent": "#E2B13C",
+          "images": [
+            "https://images.unsplash.com/photo-1626908013351-800ddd734b8a?q=80&w=1200",
+            "https://images.unsplash.com/photo-1601445638532-3c6f6c3aa1d6?q=80&w=1200",
+            "https://images.unsplash.com/photo-1625805510609-b6863d08f5ab?q=80&w=1200"
+          ]
+        },
+        {
+          "name": "Sage Silver",
+          "hex": "#4D5D53",
+          "accent": "#CCCCCC",
+          "images": [
+            "https://images.unsplash.com/photo-1541140111813-8222e9d90981?q=80&w=1200",
+            "https://images.unsplash.com/photo-1560769629-975ec94e6a86?q=80&w=1200",
+            "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?q=80&w=1200"
+          ]
+        }
+      ],
+      "sizes": [
+        { "name": "Tactile (Copper Switches)", "isAvailable": true },
+        { "name": "Linear (Silver Switches)", "isAvailable": true },
+        { "name": "Silent Linear (Ruby Switches)", "isAvailable": false }
+      ]
+    },
+    "reviews": [
+      {
+        "id": "r1",
+        "user": "Julian V.",
+        "rating": 5,
+        "date": "2026-06-12",
+        "title": "An absolute masterpiece of design",
+        "comment": "The typing acoustics are legendary. Sounds like raindrops on a tin roof, but deeper and more hollow. The weight makes it sit like a concrete slab on my desk. Definitely worth every penny.",
+        "helpfulCount": 42
+      },
+      {
+        "id": "r2",
+        "user": "Evelyn K.",
+        "rating": 5,
+        "date": "2026-05-30",
+        "title": "Pure typing luxury",
+        "comment": "As a writer, I spend 8 hours a day typing. The tactile bump on the Copper switches is incredibly crisp without being fatiguing. Visually, the copper onyx bezel matches my minimalist workspace perfectly.",
+        "helpfulCount": 18
+      },
+      {
+        "id": "r3",
+        "user": "Marcus T.",
+        "rating": 4,
+        "date": "2026-05-14",
+        "title": "Beautiful but very heavy",
+        "comment": "This keyboard is stunning and feels incredible. Just be warned, it is extremely heavy. Not something you want to travel with, but as a permanent desk fixture, it has no equal.",
+        "helpfulCount": 7
+      }
+    ],
+    "ratingBreakdown": { "5": 115, "4": 10, "3": 2, "2": 1, "1": 0 }
+  },
+  {
+    "id": "chrono-sandglass",
+    "title": "Chrono Sandglass",
+    "tagline": "Thirty minutes of pure focus, rendered in copper and glass.",
+    "brand": "Studio Hourglass",
+    "rating": 4.8,
+    "reviewCount": 74,
+    "price": 120.00,
+    "originalPrice": 150.00,
+    "discount": 20,
+    "currency": "$",
+    "description": "Time rendered tactile. The Chrono Sandglass features hand-blown borosilicate glass encasing ultra-fine metallic copper micro-spheres. Measuring precisely 30 minutes, the metallic spheres trickle down, creating micro-dunes that catch the light. Resting on a solid brushed brass pedestal, it acts as a striking focal point for deep work sessions.",
+    "specs": [
+      { "label": "Glass", "value": "Hand-blown Borosilicate Glass (heat and impact resistant)" },
+      { "label": "Sand", "value": "99.9% Pure Copper Micro-spheres" },
+      { "label": "Duration", "value": "30 Minutes (calibrated to ±5 seconds)" },
+      { "label": "Base", "value": "Solid CNC-machined Brass with anti-slip cork lining" },
+      { "label": "Height", "value": "22 cm (8.6 inches)" }
+    ],
+    "shipping": "Ships in high-density protective foam packaging. Express delivery available. Gift wrap optional.",
+    "variants": {
+      "colors": [
+        {
+          "name": "Brushed Brass",
+          "hex": "#D4AF37",
+          "accent": "#D4AF37",
+          "images": [
+            "https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?q=80&w=1200",
+            "https://images.unsplash.com/photo-1508962914676-134849a727f0?q=80&w=1200"
+          ]
+        },
+        {
+          "name": "Copper Oxide",
+          "hex": "#8A3324",
+          "accent": "#C5A059",
+          "images": [
+            "https://images.unsplash.com/photo-1616628188502-413f2fe46e5e?q=80&w=1200",
+            "https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?q=80&w=1200"
+          ]
+        }
+      ],
+      "sizes": [
+        { "name": "30-Minute Cycle", "isAvailable": true },
+        { "name": "60-Minute Cycle", "isAvailable": true }
+      ]
+    },
+    "reviews": [
+      {
+        "id": "cr1",
+        "user": "Lara S.",
+        "rating": 5,
+        "date": "2026-06-01",
+        "title": "Stunning desk ornament",
+        "comment": "Watching the metallic copper sand pile up is incredibly meditative. It has completely replaced my phone timer during study sessions.",
+        "helpfulCount": 24
+      }
+    ],
+    "ratingBreakdown": { "5": 62, "4": 8, "3": 3, "2": 1, "1": 0 }
+  },
+  {
+    "id": "terracotta-vessel",
+    "title": "Terracotta Vessel",
+    "tagline": "The slow pour ritual, perfected in mineral-rich clay.",
+    "brand": "Clay & Flow",
+    "rating": 4.7,
+    "reviewCount": 45,
+    "price": 85.00,
+    "originalPrice": 85.00,
+    "discount": 0,
+    "currency": "$",
+    "description": "An artisanal drip brewer designed for the modern slow-bar ritual. The Terracotta Vessel is hand-thrown from mineral-rich iron clay, giving it a distinctive natural orange-brown finish. The interior is lined with a clear food-safe satin glaze for thermal retention and effortless cleaning, while the exterior remains raw and textured.",
+    "specs": [
+      { "label": "Material", "value": "Natural Iron Terracotta Clay" },
+      { "label": "Glaze", "value": "Interior Satin Food-Safe Glaze" },
+      { "label": "Capacity", "value": "600ml (2-3 Cups)" },
+      { "label": "Filter Type", "value": "V60 02 standard paper filters" }
+    ],
+    "shipping": "Carefully double-wrapped in recyclable paper honeycomb sleeves. Standard shipping arrives in 3-5 business days.",
+    "variants": {
+      "colors": [
+        {
+          "name": "Natural Clay",
+          "hex": "#C86A4B",
+          "accent": "#C86A4B",
+          "images": [
+            "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?q=80&w=1200",
+            "https://images.unsplash.com/photo-1544787219-7f47ccb76574?q=80&w=1200"
+          ]
+        },
+        {
+          "name": "Ash Charcoal",
+          "hex": "#2F3136",
+          "accent": "#2F3136",
+          "images": [
+            "https://images.unsplash.com/photo-1576092768241-dec231879fc3?q=80&w=1200",
+            "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?q=80&w=1200"
+          ]
+        }
+      ],
+      "sizes": [
+        { "name": "Single Pour (350ml)", "isAvailable": true },
+        { "name": "Shared Carafe (600ml)", "isAvailable": true }
+      ]
+    },
+    "reviews": [
+      {
+        "id": "tr1",
+        "user": "Nico M.",
+        "rating": 5,
+        "date": "2026-06-18",
+        "title": "Incredible thermal properties",
+        "comment": "Keeps the brew warm during extraction. Plus, it looks gorgeous sitting on the counter. The raw tactile exterior feels amazing to hold.",
+        "helpfulCount": 11
+      }
+    ],
+    "ratingBreakdown": { "5": 38, "4": 5, "3": 1, "2": 1, "1": 0 }
+  },
+  {
+    "id": "aeon-headwear",
+    "title": "Aeon Planar Headphones",
+    "tagline": "Hear the space between the notes. Holographic planar fidelity.",
+    "brand": "Solis Audio",
+    "rating": 4.95,
+    "reviewCount": 210,
+    "price": 699.00,
+    "originalPrice": 799.00,
+    "discount": 12,
+    "currency": "$",
+    "description": "Unrivaled acoustic spatiality. The Aeon Headphones leverage lightweight planar magnetic drivers, creating a holographic soundstage with rapid transient response. The earcups are machined from solid mahogany blocks, dampening unwanted resonances. Combined with high-grain sheepskin leather earpads and a suspended spring-steel headband, long audiophile sessions feel completely weightless.",
+    "specs": [
+      { "label": "Driver Type", "value": "94mm Planar Magnetic" },
+      { "label": "Impedance", "value": "32 Ohms" },
+      { "label": "Frequency Response", "value": "6 Hz - 48,000 Hz" },
+      { "label": "Earcup Wood", "value": "FSC-Certified Honduran Mahogany" },
+      { "label": "Cabling", "value": "2m Silver-plated OCC Copper with 6.35mm jack" }
+    ],
+    "shipping": "Ships in a reinforced carbon-fiber travel case. Requires adult signature upon delivery.",
+    "variants": {
+      "colors": [
+        {
+          "name": "Mahogany Bronze",
+          "hex": "#4E2F1D",
+          "accent": "#C5A059",
+          "images": [
+            "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=1200",
+            "https://images.unsplash.com/photo-1484704849700-f032a568e944?q=80&w=1200",
+            "https://images.unsplash.com/photo-1487215078519-e21cc028cb29?q=80&w=1200"
+          ]
+        },
+        {
+          "name": "Satin Carbon",
+          "hex": "#1C1D21",
+          "accent": "#CCCCCC",
+          "images": [
+            "https://images.unsplash.com/photo-1546435770-a3e426bf472b?q=80&w=1200",
+            "https://images.unsplash.com/photo-1583394838336-acd977736f90?q=80&w=1200"
+          ]
+        }
+      ],
+      "sizes": [
+        { "name": "Open-Back (Studio)", "isAvailable": true },
+        { "name": "Closed-Back (Isolated)", "isAvailable": true }
+      ]
+    },
+    "reviews": [
+      {
+        "id": "ar1",
+        "user": "David P.",
+        "rating": 5,
+        "date": "2026-07-02",
+        "title": "Holographic imaging at its finest",
+        "comment": "I hear elements of acoustic tracks I have never heard before. The separation of instruments is pristine. The mahogany feels extremely high quality.",
+        "helpfulCount": 54
+      }
+    ],
+    "ratingBreakdown": { "5": 198, "4": 10, "3": 2, "2": 0, "1": 0 }
+  },
+  {
+    "id": "monolith-sconce",
+    "title": "Monolith Sconce Lamp",
+    "tagline": "Architecture meets illumination. Cast concrete, warm ambience.",
+    "brand": "Kast Concrete Studio",
+    "rating": 4.6,
+    "reviewCount": 38,
+    "price": 210.00,
+    "originalPrice": 210.00,
+    "discount": 0,
+    "currency": "$",
+    "description": "An architectural sculpture that illuminates. The Monolith Sconce is cast by hand from lightweight fiber-reinforced concrete. An offset brass reflector panel floats in front of the integrated warm LED array, diffusing a gentle, indirect ambient glow. Perfect as a bedside companion or a dramatic accent piece in hallways.",
+    "specs": [
+      { "label": "Body Material", "value": "High-strength fiber concrete" },
+      { "label": "Reflector", "value": "Spun brass with protective micro-coating" },
+      { "label": "Light Source", "value": "Integrated warm LED (2700K, 600 Lumens, dimmable)" },
+      { "label": "Power Source", "value": "Hardwired or plug-in (includes 2.5m woven textile cord)" }
+    ],
+    "shipping": "Includes concrete anchors and brass mounting bracket. Securely packaged in bio-degradable custom pulp molds.",
+    "variants": {
+      "colors": [
+        {
+          "name": "Raw Slate",
+          "hex": "#4D4F55",
+          "accent": "#C5A059",
+          "images": [
+            "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?q=80&w=1200",
+            "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?q=80&w=1200"
+          ]
+        },
+        {
+          "name": "Alabaster White",
+          "hex": "#E3E4E6",
+          "accent": "#C5A059",
+          "images": [
+            "https://images.unsplash.com/photo-1565814636199-ae8133055c1c?q=80&w=1200",
+            "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?q=80&w=1200"
+          ]
+        }
+      ],
+      "sizes": [
+        { "name": "Warm LED 2700K", "isAvailable": true },
+        { "name": "Studio Daylight 4000K", "isAvailable": false }
+      ]
+    },
+    "reviews": [],
+    "ratingBreakdown": { "5": 28, "4": 6, "3": 3, "2": 1, "1": 0 }
+  },
+  {
+    "id": "horizon-folio",
+    "title": "Horizon Leather Folio",
+    "tagline": "Full-grain Tuscan leather that tells your story over decades.",
+    "brand": "Sartorial Goods",
+    "rating": 4.85,
+    "reviewCount": 92,
+    "price": 95.00,
+    "originalPrice": 120.00,
+    "discount": 21,
+    "currency": "$",
+    "description": "A notebook meant to age with you. The Horizon Folio is crafted from thick, full-grain vegetable-tanned leather sourced from Tuscany. Stitched completely by hand with waxed linen thread, it contains a replaceable layout block of 120gsm fountain pen-friendly paper. The leather develops a beautiful dark patina unique to your handling.",
+    "specs": [
+      { "label": "Leather", "value": "3mm Full-grain Tuscan Vegetable-tanned Cowhide" },
+      { "label": "Thread", "value": "Heavy-duty Fil Au Chinois waxed linen thread" },
+      { "label": "Paper", "value": "160 pages, 120gsm pH-neutral, fountain pen friendly" },
+      { "label": "Size", "value": "Standard A5 (148mm x 210mm)" }
+    ],
+    "shipping": "Arrives beautifully packaged in a linen dust bag and branded cardboard box.",
+    "variants": {
+      "colors": [
+        {
+          "name": "Cognac Tan",
+          "hex": "#B06A3B",
+          "accent": "#B06A3B",
+          "images": [
+            "https://images.unsplash.com/photo-1544816155-12df9643f363?q=80&w=1200",
+            "https://images.unsplash.com/photo-1589667507963-704718ec72c5?q=80&w=1200"
+          ]
+        },
+        {
+          "name": "Forest Sage",
+          "hex": "#2E4033",
+          "accent": "#2E4033",
+          "images": [
+            "https://images.unsplash.com/photo-1512486130939-2c4f79935e4f?q=80&w=1200",
+            "https://images.unsplash.com/photo-1544816155-12df9643f363?q=80&w=1200"
+          ]
+        }
+      ],
+      "sizes": [
+        { "name": "A5 Executive", "isAvailable": true },
+        { "name": "A6 Pocket", "isAvailable": true }
+      ]
+    },
+    "reviews": [],
+    "ratingBreakdown": { "5": 78, "4": 11, "3": 2, "2": 1, "1": 0 }
+  },
+  {
+    "id": "curio-organizer",
+    "title": "Curio Desk Cradle",
+    "tagline": "Every tool in its place. Milled from a single block of walnut.",
+    "brand": "AetherForm",
+    "rating": 4.75,
+    "reviewCount": 63,
+    "price": 140.00,
+    "originalPrice": 140.00,
+    "discount": 0,
+    "currency": "$",
+    "description": "Order for your creative instruments. The Curio Cradle is milled from a single block of FSC-certified American walnut wood. It features three custom-contoured slots to store writing tools, an integrated magnetic catch for paperclips, and an angled slot that holds your phone or tablet at the perfect viewing angle.",
+    "specs": [
+      { "label": "Wood Type", "value": "FSC-certified Premium Black Walnut" },
+      { "label": "Magnet", "value": "Hidden Neodymium magnetic array" },
+      { "label": "Finish", "value": "Three coats of hand-rubbed organic Danish oil" },
+      { "label": "Dimensions", "value": "24 cm x 12 cm x 3 cm" }
+    ],
+    "shipping": "Includes non-slip micro-suction pad arrays pre-installed on base.",
+    "variants": {
+      "colors": [
+        {
+          "name": "Black Walnut",
+          "hex": "#503D2E",
+          "accent": "#C5A059",
+          "images": [
+            "https://images.unsplash.com/photo-1590736969955-71cc94801759?q=80&w=1200",
+            "https://images.unsplash.com/photo-1585776245991-cf89dd7fc73a?q=80&w=1200"
+          ]
+        },
+        {
+          "name": "Ebonized Oak",
+          "hex": "#1C1C1E",
+          "accent": "#C5A059",
+          "images": [
+            "https://images.unsplash.com/photo-1533090161767-e6ffed986c88?q=80&w=1200",
+            "https://images.unsplash.com/photo-1590736969955-71cc94801759?q=80&w=1200"
+          ]
+        }
+      ],
+      "sizes": [
+        { "name": "Standard Cradle", "isAvailable": true },
+        { "name": "Extended Station", "isAvailable": false }
+      ]
+    },
+    "reviews": [],
+    "ratingBreakdown": { "5": 50, "4": 10, "3": 2, "2": 1, "1": 0 }
+  },
+  {
+    "id": "solstice-kettle",
+    "title": "Solstice Copper Kettle",
+    "tagline": "Hand-hammered copper. Laminar pour. Ritualistic precision.",
+    "brand": "Clay & Flow",
+    "rating": 4.9,
+    "reviewCount": 81,
+    "price": 280.00,
+    "originalPrice": 320.00,
+    "discount": 12,
+    "currency": "$",
+    "description": "Crafted for precision pouring. The Solstice Kettle is hand-hammered from premium 1.5mm thick solid copper by master metalworkers. The interior is hand-tinned using traditional fire-tinning methods to ensure chemical safety and water purity. Designed with a perfect gooseneck spout, it delivers a laminar flow rate ideal for specialty coffee extractions.",
+    "specs": [
+      { "label": "Body Material", "value": "99.9% Pure Solid Copper (1.5mm thickness)" },
+      { "label": "Interior", "value": "Traditional Hand-applied Pure Tin coating" },
+      { "label": "Handle", "value": "Heat-dampening Walnut wood sleeve" },
+      { "label": "Capacity", "value": "1.0 Liter" }
+    ],
+    "shipping": "Ships with copper polishing paste and microfiber polishing cloth.",
+    "variants": {
+      "colors": [
+        {
+          "name": "Polished Copper",
+          "hex": "#B87333",
+          "accent": "#B87333",
+          "images": [
+            "https://images.unsplash.com/photo-1576092768241-dec231879fc3?q=80&w=1200",
+            "https://images.unsplash.com/photo-1595225476474-87563907a212?q=80&w=1200"
+          ]
+        },
+        {
+          "name": "Obsidian Patina",
+          "hex": "#252627",
+          "accent": "#B87333",
+          "images": [
+            "https://images.unsplash.com/photo-1576092768241-dec231879fc3?q=80&w=1200",
+            "https://images.unsplash.com/photo-1576092768241-dec231879fc3?q=80&w=1200"
+          ]
+        }
+      ],
+      "sizes": [
+        { "name": "1.0L Gooseneck", "isAvailable": true }
+      ]
+    },
+    "reviews": [],
+    "ratingBreakdown": { "5": 73, "4": 7, "3": 1, "2": 0, "1": 0 }
+  }
+]
