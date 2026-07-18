@@ -1,10 +1,10 @@
-# VistaShelf &mdash; Bespoke Product Detail Experience
+# VistaShelf - Bespoke Product Detail Experience
 
 **VistaShelf** is a production-grade, visually stunning **Product Detail Experience** (PDP) built with React (Vite), React Router v6, Tailwind CSS, and Framer Motion. 
 
 Rather than standard storefront layouts, VistaShelf is modeled after physical artisan galleries, using editorial layouts, tactile animations, and sharp dark typography to showcase premium desk implements.
 
-🚀 **[View Live Demo](#)**  
+🚀 **[View Live Demo](https://vista-shelf.vercel.app/)**  
 
 
 ---
